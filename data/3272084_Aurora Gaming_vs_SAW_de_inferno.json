@@ -1,0 +1,109 @@
+{
+  "id": "3272084",
+  "teams": [
+    {
+      "name": "SAW",
+      "score": 14,
+      "id": null
+    },
+    {
+      "name": "Aurora Gaming",
+      "score": 13,
+      "id": null
+    }
+  ],
+  "map": "de_inferno",
+  "players": [
+    {
+      "name": "jottAAA",
+      "team": "Aurora Gaming",
+      "steamid": "76561198410750263",
+      "kills": 13,
+      "assists": 8,
+      "deaths": 20,
+      "adr": 2
+    },
+    {
+      "name": "woxic",
+      "team": "Aurora Gaming",
+      "steamid": "76561198083485506",
+      "kills": 25,
+      "assists": 8,
+      "deaths": 17,
+      "adr": 12
+    },
+    {
+      "name": "MAJ3R",
+      "team": "Aurora Gaming",
+      "steamid": "76561197967432889",
+      "kills": 16,
+      "assists": 5,
+      "deaths": 21,
+      "adr": 2
+    },
+    {
+      "name": "Wicadia",
+      "team": "Aurora Gaming",
+      "steamid": "76561198812513923",
+      "kills": 18,
+      "assists": 11,
+      "deaths": 22,
+      "adr": 20
+    },
+    {
+      "name": "story",
+      "team": "SAW",
+      "steamid": "76561198065448360",
+      "kills": 16,
+      "assists": 5,
+      "deaths": 20,
+      "adr": 5
+    },
+    {
+      "name": "MUTiRiS",
+      "team": "SAW",
+      "steamid": "76561197997981170",
+      "kills": 19,
+      "assists": 9,
+      "deaths": 21,
+      "adr": 5
+    },
+    {
+      "name": "aragornN",
+      "team": "SAW",
+      "steamid": "76561198804877596",
+      "kills": 14,
+      "assists": 8,
+      "deaths": 20,
+      "adr": 3
+    },
+    {
+      "name": "ag1L",
+      "team": "SAW",
+      "steamid": "76561198186878873",
+      "kills": 23,
+      "assists": 8,
+      "deaths": 19,
+      "adr": 8
+    },
+    {
+      "name": "krazy",
+      "team": "SAW",
+      "steamid": "76561198860760060",
+      "kills": 20,
+      "assists": 6,
+      "deaths": 23,
+      "adr": 13
+    },
+    {
+      "name": "XANTARES",
+      "team": "Aurora Gaming",
+      "steamid": "76561198044118796",
+      "kills": 31,
+      "assists": 11,
+      "deaths": 16,
+      "adr": 1
+    }
+  ],
+  "ended_at": 1762087646359
+}
