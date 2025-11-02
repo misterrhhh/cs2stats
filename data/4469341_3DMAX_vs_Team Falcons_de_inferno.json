@@ -1,0 +1,109 @@
+{
+  "id": "4469341",
+  "teams": [
+    {
+      "name": "3DMAX",
+      "score": 12,
+      "id": null
+    },
+    {
+      "name": "Team Falcons",
+      "score": 9,
+      "id": null
+    }
+  ],
+  "map": "de_inferno",
+  "players": [
+    {
+      "name": "kyousuke",
+      "team": "Team Falcons",
+      "steamid": "76561199032006224",
+      "kills": 13,
+      "assists": 4,
+      "deaths": 17,
+      "adr": 0
+    },
+    {
+      "name": "TeSeS",
+      "team": "Team Falcons",
+      "steamid": "76561197996678278",
+      "kills": 11,
+      "assists": 2,
+      "deaths": 13,
+      "adr": 0
+    },
+    {
+      "name": "Graviti",
+      "team": "3DMAX",
+      "steamid": "76561198179538505",
+      "kills": 14,
+      "assists": 4,
+      "deaths": 13,
+      "adr": 0
+    },
+    {
+      "name": "Ex3rcice",
+      "team": "3DMAX",
+      "steamid": "76561198168198200",
+      "kills": 19,
+      "assists": 7,
+      "deaths": 11,
+      "adr": 0
+    },
+    {
+      "name": "Lucky",
+      "team": "3DMAX",
+      "steamid": "76561198031890115",
+      "kills": 9,
+      "assists": 6,
+      "deaths": 13,
+      "adr": 0
+    },
+    {
+      "name": "Maka",
+      "team": "3DMAX",
+      "steamid": "76561198045739761",
+      "kills": 13,
+      "assists": 3,
+      "deaths": 11,
+      "adr": 0
+    },
+    {
+      "name": "kyxsan",
+      "team": "Team Falcons",
+      "steamid": "76561198057282432",
+      "kills": 15,
+      "assists": 4,
+      "deaths": 15,
+      "adr": 0
+    },
+    {
+      "name": "m0NESY",
+      "team": "Team Falcons",
+      "steamid": "76561198074762801",
+      "kills": 9,
+      "assists": 5,
+      "deaths": 13,
+      "adr": 0
+    },
+    {
+      "name": "bodyy",
+      "team": "3DMAX",
+      "steamid": "76561198013295375",
+      "kills": 17,
+      "assists": 8,
+      "deaths": 13,
+      "adr": 0
+    },
+    {
+      "name": "NiKo",
+      "team": "Team Falcons",
+      "steamid": "76561198041683378",
+      "kills": 13,
+      "assists": 8,
+      "deaths": 14,
+      "adr": 0
+    }
+  ],
+  "ended_at": 1762090016575
+}

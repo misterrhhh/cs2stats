@@ -265,8 +265,8 @@ router.get("/series/simple", async (_req: Request, res: Response) => {
   }
 })
 
-// GET /stats/map/:id/mvp - MVP for a specific map by id
-router.get("/map/:id/mvp", async (req: Request, res: Response) => {
+// GET /stats/map/:id - Map info with MVP and all player stats
+router.get("/map/:id", async (req: Request, res: Response) => {
   try {
     const { id } = req.params
     const maps = await getAllSavedMaps()
@@ -307,17 +307,24 @@ router.get("/map/:id/mvp", async (req: Request, res: Response) => {
       }
     }
 
-    res.json({ map_id: m.id, map: m.map, teams: m.teams.map(t => t.name), mvp: best })
+    res.json({
+      map_id: m.id,
+      map: m.map,
+      teams: m.teams.map(t => t.name),
+      ended_at: m.ended_at,
+      mvp: best,
+      players: m.players,
+    })
   } catch (err) {
-    console.error("Error computing map MVP:", err)
-    res.status(500).json({ error: "Failed to compute map MVP" })
+    console.error("Error computing map details:", err)
+    res.status(500).json({ error: "Failed to compute map details" })
   }
 })
 
 
 
 // GET /stats/series/mvps - MVP for each computed series
-router.get("/series/mvp", async (_req: Request, res: Response) => {
+router.get("/series/mvps", async (_req: Request, res: Response) => {
   try {
     const maps = await getAllSavedMaps()
     const seriesList = computeSeries(maps)
