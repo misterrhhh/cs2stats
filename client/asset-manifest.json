@@ -1,0 +1,20 @@
+{
+  "files": {
+    "main.css": "/static/css/main.11df0854.css",
+    "main.js": "/static/js/main.01bdba2d.js",
+    "static/js/453.3679de86.chunk.js": "/static/js/453.3679de86.chunk.js",
+    "static/media/mvp.png": "/static/media/mvp.d3285c7b4829fa935cc6.png",
+    "static/media/scoreboard.png": "/static/media/scoreboard.e63f1823e2777e083f1f.png",
+    "static/media/Qollbi.otf": "/static/media/Qollbi.b94ffc51efaab01df23c.otf",
+    "static/media/RockidsSoftedItalic.otf": "/static/media/RockidsSoftedItalic.fdb663a49575998dba42.otf",
+    "static/media/RockidsSoftedRegular.otf": "/static/media/RockidsSoftedRegular.4b7928658c46bf6f221f.otf",
+    "index.html": "/index.html",
+    "main.11df0854.css.map": "/static/css/main.11df0854.css.map",
+    "main.01bdba2d.js.map": "/static/js/main.01bdba2d.js.map",
+    "453.3679de86.chunk.js.map": "/static/js/453.3679de86.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.11df0854.css",
+    "static/js/main.01bdba2d.js"
+  ]
+}

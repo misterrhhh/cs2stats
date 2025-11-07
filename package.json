@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "main": "index.js",
   "scripts": {
-    "start": "npx ts-node src/index.ts"
+    "start": "npx ts-node src/index.ts",
+    "dev": "nodemon"
   },
   "keywords": [],
   "author": "",
@@ -27,6 +28,8 @@
     "@types/express": "^5.0.5",
     "@types/fs-extra": "^11.0.4",
     "@types/kill-port": "^2.0.3",
-    "@types/node": "^24.9.2"
+    "@types/node": "^24.9.2",
+    "nodemon": "^3.1.10",
+    "ts-node": "^10.9.2"
   }
 }

@@ -1,0 +1,109 @@
+{
+  "id": "5130489",
+  "teams": [
+    {
+      "name": "FaZe Clan",
+      "score": 0,
+      "id": null
+    },
+    {
+      "name": "3DMAX",
+      "score": 0,
+      "id": null
+    }
+  ],
+  "map": "de_train",
+  "players": [
+    {
+      "name": "rain",
+      "team": "FaZe Clan",
+      "steamid": "76561197997351207",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "Maka",
+      "team": "3DMAX",
+      "steamid": "76561198045739761",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "Ex3rcice",
+      "team": "3DMAX",
+      "steamid": "76561198168198200",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "frozen",
+      "team": "FaZe Clan",
+      "steamid": "76561198068422762",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "Twistzz",
+      "team": "FaZe Clan",
+      "steamid": "76561198016255205",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "broky",
+      "team": "FaZe Clan",
+      "steamid": "76561198201620490",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "karrigan",
+      "team": "FaZe Clan",
+      "steamid": "76561197989430253",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "Graviti",
+      "team": "3DMAX",
+      "steamid": "76561198179538505",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "bodyy",
+      "team": "3DMAX",
+      "steamid": "76561198013295375",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    },
+    {
+      "name": "Lucky",
+      "team": "3DMAX",
+      "steamid": "76561198031890115",
+      "kills": 0,
+      "assists": 0,
+      "deaths": 0,
+      "adr": 0
+    }
+  ],
+  "ended_at": 1762466960828
+}

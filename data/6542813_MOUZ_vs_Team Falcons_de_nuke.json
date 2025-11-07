@@ -1,0 +1,109 @@
+{
+  "id": "6542813",
+  "teams": [
+    {
+      "name": "Team Falcons",
+      "score": 13,
+      "id": null
+    },
+    {
+      "name": "MOUZ",
+      "score": 7,
+      "id": null
+    }
+  ],
+  "map": "de_nuke",
+  "players": [
+    {
+      "name": "TeSeS",
+      "team": "Team Falcons",
+      "steamid": "76561197996678278",
+      "kills": 11,
+      "assists": 1,
+      "deaths": 10,
+      "adr": 54
+    },
+    {
+      "name": "kyousuke",
+      "team": "Team Falcons",
+      "steamid": "76561199032006224",
+      "kills": 21,
+      "assists": 2,
+      "deaths": 11,
+      "adr": 88
+    },
+    {
+      "name": "Spinx",
+      "team": "MOUZ",
+      "steamid": "76561198063336407",
+      "kills": 19,
+      "assists": 1,
+      "deaths": 13,
+      "adr": 96
+    },
+    {
+      "name": "torzsi",
+      "team": "MOUZ",
+      "steamid": "76561198355739212",
+      "kills": 7,
+      "assists": 3,
+      "deaths": 13,
+      "adr": 31
+    },
+    {
+      "name": "Brollan",
+      "team": "MOUZ",
+      "steamid": "76561198138828475",
+      "kills": 9,
+      "assists": 4,
+      "deaths": 14,
+      "adr": 47
+    },
+    {
+      "name": "xertioN",
+      "team": "MOUZ",
+      "steamid": "76561198193174134",
+      "kills": 11,
+      "assists": 4,
+      "deaths": 13,
+      "adr": 73
+    },
+    {
+      "name": "kyxsan",
+      "team": "Team Falcons",
+      "steamid": "76561198057282432",
+      "kills": 7,
+      "assists": 2,
+      "deaths": 13,
+      "adr": 37
+    },
+    {
+      "name": "m0NESY",
+      "team": "Team Falcons",
+      "steamid": "76561198074762801",
+      "kills": 14,
+      "assists": 3,
+      "deaths": 11,
+      "adr": 65
+    },
+    {
+      "name": "NiKo",
+      "team": "Team Falcons",
+      "steamid": "76561198041683378",
+      "kills": 14,
+      "assists": 3,
+      "deaths": 13,
+      "adr": 81
+    },
+    {
+      "name": "Jimpphat",
+      "team": "MOUZ",
+      "steamid": "76561198855375325",
+      "kills": 12,
+      "assists": 1,
+      "deaths": 14,
+      "adr": 78
+    }
+  ],
+  "ended_at": 1762443288619
+}
